@@ -1,4 +1,4 @@
-# de-ai-docs
+# natural-writing
 
 An agent skill that rewrites Chinese business documents (PPT, SOW/WBS, proposals, research reports, API docs, manuals, speaker notes, client emails, audit reports) into natural professional wording. Facts, numbers and scope stay unchanged.
 
@@ -16,16 +16,16 @@ An agent skill that rewrites Chinese business documents (PPT, SOW/WBS, proposals
 
 ```bash
 # Cursor
-git clone https://github.com/neemem/de-ai-docs ~/.cursor/skills/de-ai-docs
+git clone https://github.com/neemem/natural-writing ~/.cursor/skills/natural-writing
 # Claude Code
-git clone https://github.com/neemem/de-ai-docs ~/.claude/skills/de-ai-docs
+git clone https://github.com/neemem/natural-writing ~/.claude/skills/natural-writing
 # 其他支持 SKILL.md 的 Agent
-git clone https://github.com/neemem/de-ai-docs ~/.agents/skills/de-ai-docs
+git clone https://github.com/neemem/natural-writing ~/.agents/skills/natural-writing
 ```
 
 ## 用法
 
-让 Agent 写或改中文文档时，说「用 de-ai-docs 过一遍」。用户说只指出问题、不要改文件时，只出审计意见。
+让 Agent 写或改中文文档时，说「用 natural-writing 过一遍」。用户说只指出问题、不要改文件时，只出审计意见。
 
 ## License
 

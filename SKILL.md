@@ -1,5 +1,5 @@
 ---
-name: de-ai-docs
+name: natural-writing
 description: Rewrites Chinese business documents so they read as natural, professional writing without changing facts, numbers or scope. Use when drafting or revising PPT, SOW/WBS, proposals, research reports, API docs, manuals, speaker notes, client emails, Excel-visible text or audit reports, or when the user asks for 去AI味, 改措词, 去拗口, 人话版, or an audit that points out problems without editing.
 license: MIT
 ---
