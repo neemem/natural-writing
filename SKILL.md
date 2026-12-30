@@ -1,6 +1,6 @@
 ---
 name: natural-writing
-description: Rewrites Chinese business documents so they read as natural, professional writing without changing facts, numbers or scope. Use when drafting or revising PPT, SOW/WBS, proposals, research reports, API docs, manuals, speaker notes, client emails, Excel-visible text or audit reports, or when the user asks for 去AI味, 改措词, 去拗口, 人话版, or an audit that points out problems without editing.
+description: Rewrites Chinese business documents so they read as natural, professional writing without changing facts, numbers or scope. Use when drafting or revising PPT, SOW/WBS, proposals, research reports, analysis reports, API docs, manuals, speaker notes, client emails, weekly reports, Excel-visible text or audit reports, or when the user asks for 去AI味, 改措词, 去拗口, 人话版, or an audit that points out problems without editing.
 license: MIT
 ---
 
@@ -8,7 +8,7 @@ license: MIT
 
 给别人看的成文材料，动手前读完本文件、[reference.md](reference.md) 和 [examples.md](examples.md)。写完按过门清单逐条核对。有一条未过，整稿不算完成。
 
-适用：PPT 上屏文字、备注、Word、Markdown、PDF、Excel 的 sheet 名/表头/单元格说明/备注、SOW/WBS、方案、调研报告、现状分析、讲稿、操作手册、接口说明、发给客户的邮件和说明、审计报告。
+适用：PPT 上屏文字、备注、Word、Markdown、PDF、Excel 的 sheet 名/表头/单元格说明/备注、SOW/WBS、方案、调研报告、现状分析、分析报告、讲稿、操作手册、接口说明、发给客户的邮件、周报和说明、审计报告。
 不适用：纯代码、SQL、日志、字段名、系统枚举值，以及用户只要聊天结论、不要成文材料。
 
 ## 完成标准
@@ -34,10 +34,10 @@ license: MIT
 | 产品介绍 PPT | 给业务听众讲现有产品 | 产品方口吻。写清能做什么、做不到什么。实事求是 |
 | 交付文档 / Excel | SOW、WBS、排期、主数据、报价、Excel | 准确、专业、一句一事。写清本期交付、范围外、验收看什么 |
 | 操作手册 / 交付说明 | 操作手册、PRD、运维说明、接口说明、归档文档 | 写功能本身和具体内容。交付文档写全，操作步骤另列。字段名、JSON、SQL 保持原样，只改给人看的中文 |
-| 调研报告 / 现状分析 | 现行产品分析、渠道核对、品牌规范、可行性调研 | 先写看到的事实、统计口径和未核实项。结论停在证据上。过程指令不写进正文 |
-| 讲稿 / 备注 | 演讲稿、PPT 备注 | 口语，贴实际能力。跟着当页标题走，能直接说出口 |
-| 外发邮件 / 说明 | 发给客户的邮件、工作计划、澄清清单 | 服务方口气，对等、准确。专业，但不生硬。称谓按用户习惯 |
-| 审计 / 评审 | 审计报告、专家意见 | 先写位置和问题，再写改法。交付类审计按要求写全 |
+| 调研报告 / 现状分析 | 现行产品分析、渠道核对、品牌规范、可行性调研、会议角色分析 | 先写看到的事实、统计口径和未核实项。分析报告只写客观事实。结论停在证据上。过程指令不写进正文 |
+| 讲稿 / 备注 | 演讲稿、PPT 备注 | 口语，贴实际能力。跟着当页标题走，能直接说出口。小型会、远程会对少数客户时，按当面说明写 |
+| 外发邮件 / 说明 | 发给客户的邮件、周报、工作计划、澄清清单 | 服务方口气，对等、准确。专业，但不生硬。称谓按用户习惯 |
+| 审计 / 评审 | 审计报告、专家意见 | 先写位置和问题，再写改法。会议原文与智能纪要冲突时，以原文为准。交付类审计按要求写全 |
 
 细则和历史口径见 [reference.md](reference.md)。改写对照见 [examples.md](examples.md)。
 

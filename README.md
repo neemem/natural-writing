@@ -1,6 +1,6 @@
 # natural-writing
 
-An agent skill that rewrites Chinese business documents (PPT, SOW/WBS, proposals, research reports, API docs, manuals, speaker notes, client emails, audit reports) into natural professional wording. Facts, numbers and scope stay unchanged.
+An agent skill that rewrites Chinese business documents (PPT, SOW/WBS, proposals, research reports, analysis reports, API docs, manuals, speaker notes, client emails, weekly reports, audit reports) into natural professional wording. Facts, numbers and scope stay unchanged.
 
 改写给人看的中文材料。标题、正文、备注和邮件按正式业务文字写，主张、数字和范围保持原样。
 
